@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm Amirhossein 👋
 
-<!--
-**amirhossein-pm-mfg/amirhossein-pm-mfg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Manufacturing Engineering student at the **University of Bonab** and self-taught **Python** learner focused on building clean, practical command-line tools and engineering-oriented scripts.
 
-Here are some ideas to get you started:
+### Focus Areas
+- **Programming:** Python (functions, data structures, control flow, error handling, CLI apps)
+- **Engineering Context:** Manufacturing Engineering, unit/calculation helpers, and practical problem-solving
+- **Workflow:** Writing code independently, keeping repositories organized, and learning step by step
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Repository
+- **[python-simple-calculator](https://github.com/amirhossein-pm-mfg/python-simple-calculator)** — A CLI calculator in Python supporting arithmetic operations with input and division error handling.
+
+### Connect
+- **LinkedIn:** [amirhossein-pourmohammad-mfg](https://www.linkedin.com/in/amirhossein-pourmohammad-mfg)
